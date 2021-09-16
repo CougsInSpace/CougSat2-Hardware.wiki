@@ -15,5 +15,6 @@ Vacuum Chamber and Fitting Guides/Resources:
 https://drive.google.com/drive/folders/1pH_9bV6mOP1HdQmo6YkfECcp00E0uB0E
 
 YouTube Video Presentations on Hall Effect Thrusters (CougDrive-I):
+
 https://www.youtube.com/watch?v=F4rHFk_LbmM
 https://www.youtube.com/watch?v=Ic-kJ7q-feU
