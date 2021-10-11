@@ -22,5 +22,7 @@ https://www.youtube.com/watch?v=Ic-kJ7q-feU
 
 Links to Vacuum Flange Info:
 [Vacuum Flange Types Overview](https://en.wikipedia.org/wiki/Vacuum_flange)
+
 [KF (QF) HV Flange Technical Notes ](https://www.lesker.com/newweb/flanges/flanges_technicalnotes_kf_1.cfm)
+
 [ISO Flanges Standard](https://www.micronsteel.com/iso-flanges-standard/#standard-specifications)
