@@ -3,7 +3,8 @@ Welcome to the CougSat2-Hardware wiki!
 # Propulsion Team Resources
 
 Main Wiki:
-https://cis-old.vcea.wsu.edu/wiki/index.php/Cougs_in_Space_Wiki
+
+[https://drive.google.com/drive/folders/1ZneaSnW_KmVn5qRQTQ3hbNZmVKbupKr4](https://drive.google.com/drive/folders/1ZneaSnW_KmVn5qRQTQ3hbNZmVKbupKr4)
 
 GrabCad and Documentation:
 https://workbench.grabcad.com/workbench/projects/gcvoWyBZGI_669cC2XIKXqAUXzxJa0fq6qTkpUPal_Ms--#/folder/9733628
