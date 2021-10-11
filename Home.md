@@ -2,7 +2,7 @@ Welcome to the CougSat2-Hardware wiki!
 
 # Propulsion Team Resources
 
-Main Wiki:
+Old Main Wiki (very useful to find helpful resources talking about core spacecraft development concept for each subteam):
 
 [https://drive.google.com/drive/folders/1ZneaSnW_KmVn5qRQTQ3hbNZmVKbupKr4](https://drive.google.com/drive/folders/1ZneaSnW_KmVn5qRQTQ3hbNZmVKbupKr4)
 
