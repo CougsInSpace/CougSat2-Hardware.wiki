@@ -30,3 +30,5 @@ Links to Vacuum Flange Info:
 [KF (QF) HV Flange Technical Notes ](https://www.lesker.com/newweb/flanges/flanges_technicalnotes_kf_1.cfm)
 
 [ISO Flanges Standard](https://www.micronsteel.com/iso-flanges-standard/#standard-specifications)
+
+[Vibration Testing Small Satellites](https://drive.google.com/drive/folders/1Br6Gk8WMb34LlUZYQs6B9PtQFX0SVc-t)
