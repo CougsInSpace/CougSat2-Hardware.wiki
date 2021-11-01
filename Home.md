@@ -14,6 +14,8 @@ https://drive.google.com/drive/folders/1Br6Gk8WMb34LlUZYQs6B9PtQFX0SVc-t
 
 [Colloid Thruster to Teach Advance Electric Propulsion Techniques to Post-Secondary Students](https://digitalcommons.calpoly.edu/theses/2079/)
 
+[NASA Pressure Vessel Leak Test Requirements](https://standards.nasa.gov/standard/nasa/nasa-std-7012)
+
 Vacuum Chamber and Fitting Guides/Resources:
 https://drive.google.com/drive/folders/1pH_9bV6mOP1HdQmo6YkfECcp00E0uB0E
 
