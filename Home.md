@@ -12,6 +12,8 @@ https://workbench.grabcad.com/workbench/projects/gcvoWyBZGI_669cC2XIKXqAUXzxJa0f
 Google Drive Resources:
 https://drive.google.com/drive/folders/1Br6Gk8WMb34LlUZYQs6B9PtQFX0SVc-t
 
+[Colloid Thruster to Teach Advance Electric Propulsion Techniques to Post-Secondary Students](https://digitalcommons.calpoly.edu/theses/2079/)
+
 Vacuum Chamber and Fitting Guides/Resources:
 https://drive.google.com/drive/folders/1pH_9bV6mOP1HdQmo6YkfECcp00E0uB0E
 
