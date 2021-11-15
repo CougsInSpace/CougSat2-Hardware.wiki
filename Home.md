@@ -1,5 +1,7 @@
 Welcome to the CougSat2-Hardware wiki!
 
+[Examples of Emailing a Question in a Professional Manner](https://docs.google.com/document/d/11EZovZ2Plmc2dz6DPR49BMFyIvVv1mCOu3HL4KLWOr8/edit?usp=sharing)
+
 # Propulsion Team Resources
 
 Old Main Wiki (very useful to find helpful resources talking about core spacecraft development concept for each subteam):
