@@ -41,4 +41,4 @@ Links to Vacuum Flange Info:
 
 [Vibration Testing Small Satellites](https://drive.google.com/drive/folders/1Br6Gk8WMb34LlUZYQs6B9PtQFX0SVc-t)
 
-[Bill of Materials](https://docs.google.com/spreadsheets/d/14DUNQzLofR7SWP7QckbOC9a38j_G1v-s/edit#gid=211915515)
+[Bill of Materials (Where We Bought Previous Parts)](https://docs.google.com/spreadsheets/d/14DUNQzLofR7SWP7QckbOC9a38j_G1v-s/edit#gid=211915515)
