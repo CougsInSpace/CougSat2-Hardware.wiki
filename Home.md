@@ -14,7 +14,7 @@ https://workbench.grabcad.com/workbench/projects/gcvoWyBZGI_669cC2XIKXqAUXzxJa0f
 Google Drive Resources:
 https://drive.google.com/drive/folders/1Br6Gk8WMb34LlUZYQs6B9PtQFX0SVc-t
 
-[NASA Photos Documents](https://drive.google.com/drive/folders/1XpnNFtt_tf5UPlX_HRf5u2lw7BigFtiK)
+[NASA Photos Documents(Plasma)](https://drive.google.com/drive/folders/1ZPop1iF58SVzyjxjgW4CeoL6WHn0letM)
 
 [Colloid Thruster to Teach Advance Electric Propulsion Techniques to Post-Secondary Students](https://digitalcommons.calpoly.edu/theses/2079/)
 
